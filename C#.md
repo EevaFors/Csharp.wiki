@@ -16,3 +16,17 @@ Olion luominen on prosessi, jossa varataan tila muistista luokan määritelmän 
 Muuttujat voivat pitää sisällään monenlaisia tietoja, kuten kokonaislukuja (esim. 5, -10, 100), liukulukuja (esim. 3.14, 2.718), merkkijonoja (esim. "Hei maailma!") ja paljon muuta. Jokaisella muuttujalla on nimi, jonka avulla voit viitata siihen ja käyttää sen arvoa ohjelmassasi.
 
 **Tietotyypit** määrittelevät millaista tietoa muuttujaan voi tallentaa. Esimerkiksi kokonaislukuja, liukulukuja, merkkijonoja jne.
+Tietotyyppejä on kahdenlaisia, yksinkertaisia ja rakenteellisia. 
+
+### **Yksinkertaiset tietotyypit** 
+Silloin, kun muuttujaan voidaan sijoittaa kerrallaan vain yksi arvo, puhutaan yksinkertaisista tietotyypeistä. 
+C#-ohjelmointikielen tärkeimmät yksinkertaiset tietotyypit ilmenevät seuraavasta taulukosta:
+
+Englanti|Suomi|Käyttötarkoitus
+|---|---|---|
+**int**|Kokonaisluku 32-bittiä|Numerot ilman desimaali osaa, esim. 5, -1000, +5240
+**long**|Kokonaisluku 64-bittiä|Numerot ilman desimaali osaa, esim. 987548965236521456982
+**char**|Merkki|Yksittäinen merkki, esim. "k" tai "!"
+**string**|Merkkijono|Useammasta merkistä koostuva teksti, esim. "Eevan oma repositorio"
+**bool**|Totuusarvo|Boolean algebran totuusarvot. True (tosi) ja false (epätosi)
+**decimal**|Desimaaliluku, max 29 numeroa|Esim. 22.563254785266352145658752659
