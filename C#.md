@@ -6,7 +6,7 @@ Luokka ja olio ovat keskeisiä käsitteitä C#-ohjelmointikielessä. Ne luovat p
 **Luokat** ovat myöhemmin muodostettavien olioiden malleja, joissa määritellään tulevien olioiden rakenne. 
 Niissä kerrotaan mitä ominaisuuksia ja metodeja kyseisen luokan olioilla on.
 
-**Olio** on tietyn luokan instanssi (konkreettinen ilmentymä). 
+**Olio** on tietyn luokan yksi instanssi (konkreettinen ilmentymä). 
 Kun luot olion luokasta, se varastoi luokan ominaisuudet ja toiminnot, jotka on määritelty kyseisessä luokassa.
 Olion luominen on prosessi, jossa varataan tila muistista luokan määritelmän mukaisesti.
 Yksi luokan instanssi voi olla useita olioita, joilla kaikilla on sama luokkarakenne, mutta erilaiset ominaisuudet ja tilat.
