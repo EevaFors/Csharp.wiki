@@ -1,0 +1,1 @@
+Tässä repositoriossa käsitellään C#-ohjelmointikielen perusasioita.
