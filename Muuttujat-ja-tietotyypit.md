@@ -24,14 +24,14 @@ Englanti|Suomi|Käyttötarkoitus
 Rakenteellisia tietotyyppejä tarvitaan silloin, kun muuttujaan halutaan tallettaa useampi kuin yksi arvo kerrallaan.
 C#-ohjelmointikielen rakenteelliset tietotyypit on lueteltu alla:
 
-* ### **Struct (Rakenne):** 
+* **Struct (Rakenne):** 
     - **Mahdollistaa useiden erilaisten arvojen yhdistämisen yhteen kokonaisuuteen:** Struct on tapa yhdistää useita erilaisia arvoja yhdeksi tietotyypiksi. Tämä tarkoittaa sitä, että voit luoda structin, joka sisältää useita erilaisia tietoja tai arvoja, kuten kokonaislukuja, liukulukuja, merkkijonoja jne. Näin voit koota nämä arvot yhteen "kokonaisuuteen" ja käsitellä niitä yhtenä yksikkönä.
 
     - **Structit ovat arvotyyppejä:** Tämä tarkoittaa sitä, että structit tallennetaan suoraan muistissa ja niiden arvot kopioidaan, kun niitä siirretään muuttujasta toiseen. Arvotyypit sisältävät itse arvon, eivät viittausta siihen. Tämä eroaa viittaustyypeistä, kuten luokista, jotka tallennetaan muistiin viittauksina ja käsitellään viitteinä.
 
     - **Voivat sisältää erilaisia kenttiä:** Structit voivat sisältää erilaisia kenttiä, joita kutsutaan myös jäseniksi tai ominaisuuksiksi. Nämä kentät voivat olla mitä tahansa C# -ohjelmointikielessä sallittuja tietotyyppejä, kuten kokonaislukuja, liukulukuja, merkkijonoja, muita structeja, jne. Kentät määritellään structin sisällä ja ne kuvaavat sitä, mitä tietoa struct voi sisältää.
 
-* ### **Tuple (Monikko):** 
+* **Tuple (Monikko):** 
     - Mahdollistaa useiden erilaisten arvojen yhdistämisen yhteen kokonaisuuteen. Tuple voi sisältää eri tietotyyppejä ja sitä käytetään yleisesti väliaikaisissa tietorakenteissa.
 
 Array (Taulukko): Taulukko mahdollistaa useiden saman tietotyypin arvojen tallentamisen yhteen kokonaisuuteen. Taulukot voivat olla yksiulotteisia tai moniulotteisia.
