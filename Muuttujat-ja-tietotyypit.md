@@ -1,4 +1,3 @@
-## Muuttujat ja tietotyypit
 **Muuttujat** ovat kuin säilytyslaatikoita, joihin voit tallettaa erilaisia tietoja, kuten numeroita, kirjaimia tai muita arvoja. Voit kuvitella muuttujan tavallaan nimettynä laatikkona, jossa voit säilyttää tietoa ja käyttää sitä myöhemmin ohjelmassasi.
 
 Muuttujat voivat pitää sisällään monenlaisia tietoja, kuten kokonaislukuja (esim. 5, -10, 100), liukulukuja (esim. 3.14, 2.718), merkkijonoja (esim. "Hei maailma!") ja paljon muuta. Jokaisella muuttujalla on nimi, jonka avulla voit viitata siihen ja käyttää sen arvoa ohjelmassasi.
