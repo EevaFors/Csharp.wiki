@@ -30,5 +30,33 @@ Englanti|Suomi|Käyttötarkoitus
 **string**|Merkkijono|Useammasta merkistä koostuva teksti, esim. "Eevan oma repositorio"
 **bool**|Totuusarvo|Boolean algebran totuusarvot. True (tosi) ja false (epätosi)
 **decimal**|Desimaaliluku, max 29 numeroa|Esim. 22.563254785266352145658752659
-**float**|liukuluku 32-bittiä|Tarkkuus max. 9 numeroa, esim. 326.58
-**double**|liukuluku 64-bittiä|Tarkkuus max.17 numeroa
+**float**|Liukuluku 32-bittiä|Tarkkuus max. 9 numeroa, esim. 326.58
+**double**|Liukuluku 64-bittiä|Tarkkuus max.17 numeroa
+
+### **Rakenteelliset tietotyypit**
+Rakenteellisia tietotyyppejä tarvitaan silloin, kun muuttujaan halutaan tallettaa useampi kuin yksi arvo kerrallaan.
+C#-ohjelmointikielen rakenteelliset tietotyypit on lueteltu alla:
+
+* ### **Struct (Rakenne):** 
+    - **Mahdollistaa useiden erilaisten arvojen yhdistämisen yhteen kokonaisuuteen:** Struct on tapa yhdistää useita erilaisia arvoja yhdeksi tietotyypiksi. Tämä tarkoittaa sitä, että voit luoda structin, joka sisältää useita erilaisia tietoja tai arvoja, kuten kokonaislukuja, liukulukuja, merkkijonoja jne. Näin voit koota nämä arvot yhteen "kokonaisuuteen" ja käsitellä niitä yhtenä yksikkönä.
+
+    - **Structit ovat arvotyyppejä:** Tämä tarkoittaa sitä, että structit tallennetaan suoraan muistissa ja niiden arvot kopioidaan, kun niitä siirretään muuttujasta toiseen. Arvotyypit sisältävät itse arvon, eivät viittausta siihen. Tämä eroaa viittaustyypeistä, kuten luokista, jotka tallennetaan muistiin viittauksina ja käsitellään viitteinä.
+
+    - **Voivat sisältää erilaisia kenttiä:** Structit voivat sisältää erilaisia kenttiä, joita kutsutaan myös jäseniksi tai ominaisuuksiksi. Nämä kentät voivat olla mitä tahansa C# -ohjelmointikielessä sallittuja tietotyyppejä, kuten kokonaislukuja, liukulukuja, merkkijonoja, muita structeja, jne. Kentät määritellään structin sisällä ja ne kuvaavat sitä, mitä tietoa struct voi sisältää.
+
+* ### **Tuple (Monikko):** 
+    - Mahdollistaa useiden erilaisten arvojen yhdistämisen yhteen kokonaisuuteen. Tuple voi sisältää eri tietotyyppejä ja sitä käytetään yleisesti väliaikaisissa tietorakenteissa.
+
+Array (Taulukko): Taulukko mahdollistaa useiden saman tietotyypin arvojen tallentamisen yhteen kokonaisuuteen. Taulukot voivat olla yksiulotteisia tai moniulotteisia.
+
+Enum (Enumerointi): Enum mahdollistaa nimettyjen vakioarvojen määrittämisen. Sitä käytetään, kun tarvitaan joukkoa nimettyjä arvoja.
+
+Class (Luokka): Luokka mahdollistaa useiden erilaisten tietojen yhdistämisen yhteen kokonaisuuteen. Luokat ovat viittaustyyppejä ja voivat sisältää kenttiä, ominaisuuksia, metodeja ja tapahtumia.
+
+Record (Tietue): Record on uusi C# 9 -version myötä esitelty rakenne, joka tarjoaa helpon tavan määritellä tietorakenteita, jotka pääasiassa sisältävät vain tietoja (dataa) eikä toiminnallisuutta.
+
+Interface (Rajapinta): Rajapinta määrittelee joukon ominaisuuksia ja metodeja, jotka luokat voivat toteuttaa. Ne ovat tärkeitä abstraktien tyyppien ja polymorfismin toteuttamisessa.
+
+Delegate (Delegaatti): Delegaatti on tyyppiturvallinen osoitin metodiin. Se mahdollistaa metodin siirtämisen toiselle metodille, mikä on hyödyllistä tapahtumien käsittelyssä, callback-toiminnoissa ja muissa tilanteissa, joissa tarvitaan dynaamista metodeiden suoritusta.
+
+Pointer (Osoitin): C# sisältää myös mahdollisuuden käsitellä osoittimia, vaikka se on pääasiassa korkean tason kieli. Pointerit mahdollistavat suoran muistin manipuloinnin ja ovat käytössä lähinnä alhaisen tason ohjelmoinnissa tai pinnallisesti ulkoisissa funktioissa.
