@@ -1,4 +1,3 @@
-## Luokat ja oliot
 **Luokka** ja **olio** ovat keskeisiä käsitteitä C#-ohjelmointikielessä. Ne luovat perustan koko koodille. 
 
 **Luokat** ovat myöhemmin muodostettavien olioiden malleja, joissa määritellään tulevien olioiden rakenne. 
