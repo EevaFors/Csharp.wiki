@@ -62,10 +62,15 @@ C#-ohjelmointikielen rakenteelliset tietotyypit on lueteltu alla:
 * **Class (Luokka):** 
     - Luokka mahdollistaa useiden erilaisten tietojen yhdistämisen yhteen kokonaisuuteen. Luokat ovat viittaustyyppejä ja voivat sisältää kenttiä, ominaisuuksia, metodeja ja tapahtumia. Luokkia käytetään yleisesti monenlaisissa tilanteissa ohjelmoinnissa, erityisesti silloin, kun tarvitaan monimutkaisten tietojen tai toimintojen järjestämistä yhtenä kokonaisuutena.
 
-Record (Tietue): Record on uusi C# 9 -version myötä esitelty rakenne, joka tarjoaa helpon tavan määritellä tietorakenteita, jotka pääasiassa sisältävät vain tietoja (dataa) eikä toiminnallisuutta.
+Record (Tietue): 
+    - Record on uusi C# 9 -version myötä esitelty rakenne, joka tarjoaa helpon tavan määritellä tietorakenteita, jotka pääasiassa sisältävät vain tietoja (dataa) eikä toiminnallisuutta. 
 
-Interface (Rajapinta): Rajapinta määrittelee joukon ominaisuuksia ja metodeja, jotka luokat voivat toteuttaa. Ne ovat tärkeitä abstraktien tyyppien ja polymorfismin toteuttamisessa.
+    - Recordit tarjoavat yksinkertaisen syntaksin tietorakenteiden määrittämiseen. Voit määrittää recordin käyttämällä "record" -avainsanaa, ja sitten luetella sen kentät.
 
-Delegate (Delegaatti): Delegaatti on tyyppiturvallinen osoitin metodiin. Se mahdollistaa metodin siirtämisen toiselle metodille, mikä on hyödyllistä tapahtumien käsittelyssä, callback-toiminnoissa ja muissa tilanteissa, joissa tarvitaan dynaamista metodeiden suoritusta.
+    - Recordit ovat oletusarvoisesti muuttumattomia. Tämä tarkoittaa sitä, että kun luot recordin, sen kenttien arvot eivät voi muuttua sen luomisen jälkeen. Tämä auttaa välttämään vahinkoja ja tekee koodista helpommin ennustettavaa.
 
-Pointer (Osoitin): C# sisältää myös mahdollisuuden käsitellä osoittimia, vaikka se on pääasiassa korkean tason kieli. Pointerit mahdollistavat suoran muistin manipuloinnin ja ovat käytössä lähinnä alhaisen tason ohjelmoinnissa tai pinnallisesti ulkoisissa funktioissa.
+* **Interface (Rajapinta):** 
+    - Rajapinta määrittelee joukon ominaisuuksia ja metodeja, jotka luokat voivat toteuttaa. Ne ovat tärkeitä abstraktien tyyppien ja polymorfismin toteuttamisessa.
+
+* **Delegate (Delegaatti):** 
+    - Delegaatti on tyyppiturvallinen osoitin metodiin. Se mahdollistaa metodin siirtämisen toiselle metodille, mikä on hyödyllistä tapahtumien käsittelyssä, callback-toiminnoissa ja muissa tilanteissa, joissa tarvitaan dynaamista metodeiden suoritusta.
