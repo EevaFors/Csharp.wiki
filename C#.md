@@ -96,3 +96,19 @@ C#-ohjelmointikielen rakenteelliset tietotyypit on lueteltu alla:
     - Sanakirja on tietorakenne, joka koostuu avain-arvo-pareista, eli jokaisella arvolla on siihen liittyvä avain. Tämä mahdollistaa nopean avainperusteisen haun ja arvon saannin. 
 
     - Sanakirjoja käytetään tilanteissa, joissa tarvitaan tehokasta tietojen tallennusta ja hakuja avaimen perusteella. Esimerkkejä ovat sanakirjatietokannat, tietueet ja asetukset. C#-ohjelmointikielessä Dictionary-luokka tarjoaa toteutuksen tälle tietorakenteelle.
+
+* **Hashtable (Hajautustaulu):**
+
+    - Hashtable on tietorakenne, joka tallentaa avain-arvo-pareja ja mahdollistaa tehokkaan tiedon tallennuksen ja haun avaimen perusteella. Se perustuu hajautusfunktioon, joka muuntaa avaimen indeksiksi taulukossa. Tämä mahdollistaa nopean haun ja lisäyksen, sillä avainta vastaava arvo voidaan hakea suoraan sen hajautetusta indeksistä.
+
+    - **Hajautustaulun toimintaperiaate on seuraava:**
+
+        - **Avain-arvo-parit:** Hajautustaulu koostuu avain-arvo-pareista, joissa jokaisella arvolla on siihen liittyvä avain. Tätä tietorakennetta käytetään usein tilanteissa, joissa on tarpeen tallentaa ja hakea tietoja avaimen perusteella.
+
+        - **Hajautusfunktio:** Avain muunnetaan hajautusfunktion avulla taulukon indeksiksi. Tämä mahdollistaa tehokkaan haun ja lisäyksen, koska avainta vastaava arvo voidaan tallentaa ja hakea suoraan sen hajautetusta indeksistä.
+
+        - **Tehokas haku:** Koska hajautustaulu käyttää hajautusfunktiota avaimen muuttamiseen taulukon indeksiksi, hakuoperaatio on usein hyvin nopea ja tehokas, varsinkin jos hajautusfunktio on hyvin suunniteltu ja taulukon koko on riittävän suuri.
+
+        - **Muuttuvuus:** Monissa toteutuksissa hajautustaulut ovat dynaamisia ja skaalautuvia, mikä tarkoittaa, että niiden koko voi muuttua dynaamisesti tarpeen mukaan. Tämä tekee hajautustauluista joustavia ja soveltuvia monenlaisiin käyttötarkoituksiin.
+
+    - Hajautustauluja käytetään laajasti ohjelmoinnissa tietokantojen indeksoinnista, sanakirjarakenteisiin ja useisiin muihin sovelluksiin, joissa tarvitaan tehokasta avain-arvo-tallennusta ja hakua.
