@@ -48,7 +48,7 @@ C#-ohjelmointikielen rakenteelliset tietotyypit on lueteltu alla:
    - Tupleja käytetään yleisesti tilapäisten tietorakenteiden luomiseen, kun tarvitaan yksinkertainen tapa tallentaa ja siirtää useita arvoja yhdessä. Esimerkkejä käyttökohteista ovat esimerkiksi funktiot, jotka palauttavat useita arvoja samanaikaisesti tai tapahtumakäsittelijät, jotka siirtävät useita tietoja kerralla. Tupleja ei yleensä käytetä pysyvien tietorakenteiden tallentamiseen.
 
 * **Array (Taulukko/Vektori):** 
-   - Mahdollistaa samantyyppisten arvojen tallentamisen yhdeksi kokonaisuudeksi. Esimerkiksi voit tallentaa useita kokonaislukuja, liukulukuja tai merkkijonoja yhteen taulukkoon. 
+   - Mahdollistaa samantyyppisten arvojen tallentamisen yhdeksi kokonaisuudeksi. Esimerkiksi voit tallentaa useita kokonaislukuja, liukulukuja tai merkkijonoja yhteen taulukkoon. Huomaa, että taulukoiden indeksit alkavat aina 0:sta. Ensimmäinen rivi on siis rivi 0.
 
     - Taulukot ovat perustavanlaatuisia tietorakenteita, joita käytetään laajasti ohjelmoinnissa datan järjestämiseen ja käsittelyyn. Ne tarjoavat tehokkaan tavan käsitellä suuria määriä samantyyppisiä tietoja yhtenä kokonaisuutena. 
 
@@ -77,3 +77,12 @@ C#-ohjelmointikielen rakenteelliset tietotyypit on lueteltu alla:
 
 * **Pointer (Osoitin):** 
    - C# sisältää myös mahdollisuuden käsitellä osoittimia, vaikka se on pääasiassa korkean tason kieli. Pointerit mahdollistavat suoran muistin manipuloinnin ja ovat käytössä lähinnä alhaisen tason ohjelmoinnissa tai pinnallisesti ulkoisissa funktioissa.
+
+* **Stack (Pino):**
+    - Stack ei ole C# -ohjelmointikielessä suoraan määritelty rakenteellinen tietotyyppi samalla tavalla kuin esimerkiksi luokat, structit, recordit ja enumit, mutta se on silti tärkeä ja yleisesti käytetty tietorakenne. 
+
+    - Stack voidaan toteuttaa eri tavoilla, esimerkiksi käyttämällä kokoelmaluokkia tai itse toteutettuja pinoja. Yleensä C# -ohjelmointikielessä pinoa käytetään LIFO (Last-In-First-Out) -periaatteen mukaisesti, missä viimeksi lisätty alkio poistetaan ensimmäisenä. 
+
+* **Queue (Jono):**
+    - Tietorakenne, joka toimii periaatteella FIFO (First-In-First-Out), mikä tarkoittaa, että ensimmäisenä jonoon lisätty alkio poistetaan ensimmäisenä. Se toimii samalla periaatteella kuin jono ihmisiä supermarketin kassajonossa: ensimmäisenä jonoon tullut asiakas palvellaan ensin ja poistuu jonosta. Queuea voidaan käyttää monissa tilanteissa, joissa tarvitaan jonkinlaista jonotusjärjestelmää. 
+
