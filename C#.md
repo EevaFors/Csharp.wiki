@@ -92,7 +92,7 @@ C#-ohjelmointikielen rakenteelliset tietotyypit on lueteltu alla:
 
    - Jonoa käytetään tilanteissa, joissa tiedonkäsittelyssä on tärkeää säilyttää järjestys, kuten tehtäväjonoissa tai resurssien hallinnassa.
 
-* **Dictionary(Sanakirja):**
+* **Dictionary (Sanakirja):**
     - Sanakirja on tietorakenne, joka koostuu avain-arvo-pareista, eli jokaisella arvolla on siihen liittyvä avain. Tämä mahdollistaa nopean avainperusteisen haun ja arvon saannin. 
 
     - Sanakirjoja käytetään tilanteissa, joissa tarvitaan tehokasta tietojen tallennusta ja hakuja avaimen perusteella. Esimerkkejä ovat sanakirjatietokannat, tietueet ja asetukset. C#-ohjelmointikielessä Dictionary-luokka tarjoaa toteutuksen tälle tietorakenteelle.
