@@ -14,6 +14,19 @@ Olio on tietyn luokan instanssi (konkreettinen ilmentymä). Kun luot olion luoka
 
 Muuttujat voivat pitää sisällään monenlaisia tietoja, kuten kokonaislukuja (esim. 5, -10, 100), liukulukuja (esim. 3.14, 2.718), merkkijonoja (esim. "Hei maailma!") ja paljon muuta. Jokaisella muuttujalla on nimi, jonka avulla voit viitata siihen ja käyttää sen arvoa ohjelmassasi.
 
+Kääntäjää käyttävissä kielissä kuten C#:ssa, muuttujan tietotyyppi on erikseen määriteltävä eikä muuttujalle välttämättä heti anneta arvoa. C#-kielessä muuttuja voidaan ensin esitellä (declare variable) ja antaa sille arvo (assign value) vasta myöhemmin.
+
+Muuttujaa voidaan käyttää sen näkyvyysalueella (scope). Näkyvyyttä säädellään pääasiassa ohjelman lohkorakenteen perusteella (variable scope) sekä erilaisten saantimääreiden (access modifier) avulla. Lisäksi käytettävissä ovat nimiavaruudet (namespace) joiden avulla muuttujia voidaan suojata tahattomalta ylikirjoittamiselta.
+
+Usein halutaan erikseen vaikuttaa muuttujien näkyvyyteen saantimääreiden (access modifier) avulla. Niitä voidaan käyttää sekä muuttujien että metodien kanssa. Seuraavassa taulukossa ovat tärkeimmät saantimääreet:
+
+|Määre|Muuttujan käyttöalue|
+|---|---|
+public|Muuttujaa voidaan käyttää kaikkialla|
+private|Muuttujaa voidaan käyttää vain saman luokan sisällä|
+protected|Muuttuja on käytettävissä vain luokan tai luokan perillisen sisällä|
+internal|Muuttuja on käytettävissä saman assemblyn (.exe) sisällä|
+
 **Tietotyypit** määrittelevät millaista tietoa muuttujaan voi tallentaa. Esimerkiksi kokonaislukuja, liukulukuja, merkkijonoja jne.
 Tietotyyppejä on kahdenlaisia, yksinkertaisia ja rakenteellisia. 
 
