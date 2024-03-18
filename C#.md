@@ -54,9 +54,13 @@ C#-ohjelmointikielen rakenteelliset tietotyypit on lueteltu alla:
 
     - Taulukot voivat olla joko yksiulotteisia tai moniulotteisia. Yksiulotteiset taulukot ovat yksinkertaisia listoja, joissa arvot tallennetaan yhteen riviin tai sarakkeeseen. Moniulotteiset taulukot ovat taulukoita, jotka koostuvat useammasta rivistä ja sarakkeesta.
 
-Enum (Enumerointi): Enum mahdollistaa nimettyjen vakioarvojen määrittämisen. Sitä käytetään, kun tarvitaan joukkoa nimettyjä arvoja.
+* **Enum (Enumerointi):** 
+    - Enumin avulla on mahdollista määrittää joukko nimettyjä arvoja. Näille arvoille annetaan ymmärrettävät nimet, jotka kuvaavat niiden tarkoitusta ohjelmassa. Esimerkiksi voit määrittää enumin, joka kuvaa viikonpäiviä ja antaa jokaiselle viikonpäivälle oman nimen (Maanantai, tiistai jne.)
 
-Class (Luokka): Luokka mahdollistaa useiden erilaisten tietojen yhdistämisen yhteen kokonaisuuteen. Luokat ovat viittaustyyppejä ja voivat sisältää kenttiä, ominaisuuksia, metodeja ja tapahtumia.
+    - Enumeja käytetään tilanteissa, joissa tarvitsee määrittää kokoelma vaihtoehtoisia arvoja, joista jokaisella on oma merkityksensä. Ne tekevät koodista helpommin luettavaa ja ymmärrettävää, koska ohjelmoija voi käyttää selkeitä nimiä arvojen sijaan. Esimerkiksi sen sijaan, että käyttäisit numeroita merkitsemään viikonpäiviä, voit käyttää enumia, jossa on selkeät nimet, kuten "Maanantai", "Tiistai", jne.
+
+* **Class (Luokka):** 
+    - Luokka mahdollistaa useiden erilaisten tietojen yhdistämisen yhteen kokonaisuuteen. Luokat ovat viittaustyyppejä ja voivat sisältää kenttiä, ominaisuuksia, metodeja ja tapahtumia. Luokkia käytetään yleisesti monenlaisissa tilanteissa ohjelmoinnissa, erityisesti silloin, kun tarvitaan monimutkaisten tietojen tai toimintojen järjestämistä yhtenä kokonaisuutena.
 
 Record (Tietue): Record on uusi C# 9 -version myötä esitelty rakenne, joka tarjoaa helpon tavan määritellä tietorakenteita, jotka pääasiassa sisältävät vain tietoja (dataa) eikä toiminnallisuutta.
 
