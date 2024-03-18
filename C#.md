@@ -74,3 +74,6 @@ C#-ohjelmointikielen rakenteelliset tietotyypit on lueteltu alla:
 
 * **Delegate (Delegaatti):** 
     - Delegaatti on tyyppiturvallinen osoitin metodiin. Se mahdollistaa metodin siirtämisen toiselle metodille, mikä on hyödyllistä tapahtumien käsittelyssä, callback-toiminnoissa ja muissa tilanteissa, joissa tarvitaan dynaamista metodeiden suoritusta.
+
+* **Pointer (Osoitin):** 
+   - C# sisältää myös mahdollisuuden käsitellä osoittimia, vaikka se on pääasiassa korkean tason kieli. Pointerit mahdollistavat suoran muistin manipuloinnin ja ovat käytössä lähinnä alhaisen tason ohjelmoinnissa tai pinnallisesti ulkoisissa funktioissa.
