@@ -62,7 +62,7 @@ C#-ohjelmointikielen rakenteelliset tietotyypit on lueteltu alla:
 * **Class (Luokka):** 
     - Luokka mahdollistaa useiden erilaisten tietojen yhdistämisen yhteen kokonaisuuteen. Luokat ovat viittaustyyppejä ja voivat sisältää kenttiä, ominaisuuksia, metodeja ja tapahtumia. Luokkia käytetään yleisesti monenlaisissa tilanteissa ohjelmoinnissa, erityisesti silloin, kun tarvitaan monimutkaisten tietojen tai toimintojen järjestämistä yhtenä kokonaisuutena.
 
-Record (Tietue): 
+* **Record (Tietue):** 
     - Record on uusi C# 9 -version myötä esitelty rakenne, joka tarjoaa helpon tavan määritellä tietorakenteita, jotka pääasiassa sisältävät vain tietoja (dataa) eikä toiminnallisuutta. 
 
     - Recordit tarjoavat yksinkertaisen syntaksin tietorakenteiden määrittämiseen. Voit määrittää recordin käyttämällä "record" -avainsanaa, ja sitten luetella sen kentät.
