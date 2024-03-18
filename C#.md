@@ -79,10 +79,20 @@ C#-ohjelmointikielen rakenteelliset tietotyypit on lueteltu alla:
    - C# sisältää myös mahdollisuuden käsitellä osoittimia, vaikka se on pääasiassa korkean tason kieli. Pointerit mahdollistavat suoran muistin manipuloinnin ja ovat käytössä lähinnä alhaisen tason ohjelmoinnissa tai pinnallisesti ulkoisissa funktioissa.
 
 * **Stack (Pino):**
-    - Stack ei ole C# -ohjelmointikielessä suoraan määritelty rakenteellinen tietotyyppi samalla tavalla kuin esimerkiksi luokat, structit, recordit ja enumit, mutta se on silti tärkeä ja yleisesti käytetty tietorakenne. 
+    - Pino on abstrakti tietorakenne, joka noudattaa LIFO (Last In, First Out) -periaatetta, mikä tarkoittaa, että viimeiseksi lisätty alkio poistetaan ensimmäisenä. 
 
-    - Stack voidaan toteuttaa eri tavoilla, esimerkiksi käyttämällä kokoelmaluokkia tai itse toteutettuja pinoja. Yleensä C# -ohjelmointikielessä pinoa käytetään LIFO (Last-In-First-Out) -periaatteen mukaisesti, missä viimeksi lisätty alkio poistetaan ensimmäisenä. 
+    - Pinossa on kaksi perusoperaatiota: "push", joka lisää alkion pinoon ja "pop", joka poistaa viimeisimmän alkion. Pinossa voi olla muitakin operaatioita, kuten "peek", joka palauttaa viimeisimmän alkion mutta ei poista sitä. 
+
+    - Pinoa käytetään tilanteissa, joissa tarvitaan viimeisimmän tietyn datan säilyttämistä ja käyttämistä, kuten rekursiivisissa funktioissa tai toiminnossa, joka tarvitsee viimeisimmät tiedot käsiteltäväksi. 
 
 * **Queue (Jono):**
-    - Tietorakenne, joka toimii periaatteella FIFO (First-In-First-Out), mikä tarkoittaa, että ensimmäisenä jonoon lisätty alkio poistetaan ensimmäisenä. Se toimii samalla periaatteella kuin jono ihmisiä supermarketin kassajonossa: ensimmäisenä jonoon tullut asiakas palvellaan ensin ja poistuu jonosta. Queuea voidaan käyttää monissa tilanteissa, joissa tarvitaan jonkinlaista jonotusjärjestelmää. 
+    - Jono on bstrakti tietorakenne, joka noudattaa FIFO (First In, First Out) -periaatetta, mikä tarkoittaa, että ensimmäisenä lisätty alkio poistetaan ensimmäisenä. 
 
+    - Jonoon voi lisätä alkioita "enqueue"-operaatiolla ja poistaa alkioita "dequeue"-operaatiolla. Jonossa on myös muita operaatioita, kuten "peek", joka palauttaa ensimmäisen alkion mutta ei poista sitä, ja "count", joka palauttaa jonon kokonaismäärän. 
+
+   - Jonoa käytetään tilanteissa, joissa tiedonkäsittelyssä on tärkeää säilyttää järjestys, kuten tehtäväjonoissa tai resurssien hallinnassa.
+
+* **Dictionary(Sanakirja):**
+    - Sanakirja on tietorakenne, joka koostuu avain-arvo-pareista, eli jokaisella arvolla on siihen liittyvä avain. Tämä mahdollistaa nopean avainperusteisen haun ja arvon saannin. 
+
+    - Sanakirjoja käytetään tilanteissa, joissa tarvitaan tehokasta tietojen tallennusta ja hakuja avaimen perusteella. Esimerkkejä ovat sanakirjatietokannat, tietueet ja asetukset. C#-ohjelmointikielessä Dictionary-luokka tarjoaa toteutuksen tälle tietorakenteelle.
