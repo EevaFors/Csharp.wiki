@@ -37,16 +37,22 @@ Rakenteellisia tietotyyppejä tarvitaan silloin, kun muuttujaan halutaan tallett
 C#-ohjelmointikielen rakenteelliset tietotyypit on lueteltu alla:
 
 * **Struct (Rakenne):** 
-    - **Mahdollistaa useiden erilaisten arvojen yhdistämisen yhteen kokonaisuuteen:** Struct on tapa yhdistää useita erilaisia arvoja yhdeksi tietotyypiksi. Tämä tarkoittaa sitä, että voit luoda structin, joka sisältää useita erilaisia tietoja tai arvoja, kuten kokonaislukuja, liukulukuja, merkkijonoja jne. Näin voit koota nämä arvot yhteen "kokonaisuuteen" ja käsitellä niitä yhtenä yksikkönä.
+    - Tapa yhdistää useita erilaisia arvoja yhdeksi tietotyypiksi. Structit voivat sisältää erilaisia kenttiä, joita kutsutaan myös jäseniksi tai ominaisuuksiksi. Nämä kentät voivat olla mitä tahansa C# -ohjelmointikielessä sallittuja tietotyyppejä, kuten kokonaislukuja, liukulukuja, merkkijonoja, muita structeja, jne. Kentät määritellään structin sisällä ja ne kuvaavat sitä, mitä tietoa struct voi sisältää.
 
-    - **Structit ovat arvotyyppejä:** Tämä tarkoittaa sitä, että structit tallennetaan suoraan muistissa ja niiden arvot kopioidaan, kun niitä siirretään muuttujasta toiseen. Arvotyypit sisältävät itse arvon, eivät viittausta siihen. Tämä eroaa viittaustyypeistä, kuten luokista, jotka tallennetaan muistiin viittauksina ja käsitellään viitteinä.
+    - Structit ovat arvotyyppejä. Tämä tarkoittaa sitä, että structit tallennetaan suoraan muistissa ja niiden arvot kopioidaan, kun niitä siirretään muuttujasta toiseen. Arvotyypit sisältävät itse arvon, eivät viittausta siihen. Tämä eroaa viittaustyypeistä, kuten luokista, jotka tallennetaan muistiin viittauksina ja käsitellään viitteinä.
 
-    - **Voivat sisältää erilaisia kenttiä:** Structit voivat sisältää erilaisia kenttiä, joita kutsutaan myös jäseniksi tai ominaisuuksiksi. Nämä kentät voivat olla mitä tahansa C# -ohjelmointikielessä sallittuja tietotyyppejä, kuten kokonaislukuja, liukulukuja, merkkijonoja, muita structeja, jne. Kentät määritellään structin sisällä ja ne kuvaavat sitä, mitä tietoa struct voi sisältää.
 
 * **Tuple (Monikko):** 
     - Mahdollistaa useiden erilaisten arvojen yhdistämisen yhteen kokonaisuuteen. Tuple voi sisältää eri tietotyyppejä ja sitä käytetään yleisesti väliaikaisissa tietorakenteissa.
 
-Array (Taulukko): Taulukko mahdollistaa useiden saman tietotyypin arvojen tallentamisen yhteen kokonaisuuteen. Taulukot voivat olla yksiulotteisia tai moniulotteisia.
+   - Tupleja käytetään yleisesti tilapäisten tietorakenteiden luomiseen, kun tarvitaan yksinkertainen tapa tallentaa ja siirtää useita arvoja yhdessä. Esimerkkejä käyttökohteista ovat esimerkiksi funktiot, jotka palauttavat useita arvoja samanaikaisesti tai tapahtumakäsittelijät, jotka siirtävät useita tietoja kerralla. Tupleja ei yleensä käytetä pysyvien tietorakenteiden tallentamiseen.
+
+* **Array (Taulukko/Vektori):** 
+   - Mahdollistaa samantyyppisten arvojen tallentamisen yhdeksi kokonaisuudeksi. Esimerkiksi voit tallentaa useita kokonaislukuja, liukulukuja tai merkkijonoja yhteen taulukkoon. 
+
+    - Taulukot ovat perustavanlaatuisia tietorakenteita, joita käytetään laajasti ohjelmoinnissa datan järjestämiseen ja käsittelyyn. Ne tarjoavat tehokkaan tavan käsitellä suuria määriä samantyyppisiä tietoja yhtenä kokonaisuutena. 
+
+    - Taulukot voivat olla joko yksiulotteisia tai moniulotteisia. Yksiulotteiset taulukot ovat yksinkertaisia listoja, joissa arvot tallennetaan yhteen riviin tai sarakkeeseen. Moniulotteiset taulukot ovat taulukoita, jotka koostuvat useammasta rivistä ja sarakkeesta.
 
 Enum (Enumerointi): Enum mahdollistaa nimettyjen vakioarvojen määrittämisen. Sitä käytetään, kun tarvitaan joukkoa nimettyjä arvoja.
 
