@@ -114,6 +114,8 @@ C#-ohjelmointikielen rakenteelliset tietotyypit on lueteltu alla:
 
     - Hashtable on tietorakenne, joka tallentaa avain-arvo-pareja ja mahdollistaa tehokkaan tiedon tallennuksen ja haun avaimen perusteella. Se perustuu hajautusfunktioon, joka muuntaa avaimen indeksiksi taulukossa. Tämä mahdollistaa nopean haun ja lisäyksen, sillä avainta vastaava arvo voidaan hakea suoraan sen hajautetusta indeksistä.
 
+    - Hajautustauluja käytetään laajasti ohjelmoinnissa tietokantojen indeksoinnista, sanakirjarakenteisiin ja useisiin muihin sovelluksiin, joissa tarvitaan tehokasta avain-arvo-tallennusta ja hakua.
+
     - **Hajautustaulun toimintaperiaate on seuraava:**
 
         - **Avain-arvo-parit:** Hajautustaulu koostuu avain-arvo-pareista, joissa jokaisella arvolla on siihen liittyvä avain. Tätä tietorakennetta käytetään usein tilanteissa, joissa on tarpeen tallentaa ja hakea tietoja avaimen perusteella.
@@ -124,4 +126,4 @@ C#-ohjelmointikielen rakenteelliset tietotyypit on lueteltu alla:
 
         - **Muuttuvuus:** Monissa toteutuksissa hajautustaulut ovat dynaamisia ja skaalautuvia, mikä tarkoittaa, että niiden koko voi muuttua dynaamisesti tarpeen mukaan. Tämä tekee hajautustauluista joustavia ja soveltuvia monenlaisiin käyttötarkoituksiin.
 
-    - Hajautustauluja käytetään laajasti ohjelmoinnissa tietokantojen indeksoinnista, sanakirjarakenteisiin ja useisiin muihin sovelluksiin, joissa tarvitaan tehokasta avain-arvo-tallennusta ja hakua.
+    
