@@ -27,6 +27,10 @@ private|Muuttujaa voidaan käyttää vain saman luokan sisällä|
 protected|Muuttuja on käytettävissä vain luokan tai luokan perillisen sisällä|
 internal|Muuttuja on käytettävissä saman assemblyn (.exe) sisällä|
 
+
+***
+
+
 **Tietotyypit** määrittelevät millaista tietoa muuttujaan voi tallentaa. Esimerkiksi kokonaislukuja, liukulukuja, merkkijonoja jne.
 Tietotyyppejä on kahdenlaisia, yksinkertaisia ja rakenteellisia. 
 
