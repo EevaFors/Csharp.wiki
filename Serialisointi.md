@@ -1,0 +1,1 @@
+Serialisoinnilla tarkoitetaan menetelmää, jolla oliot tallennetaan tietokantaan tai tiedostoon. Tiedostoon tallentaminen voidaan tehdä konekielisessä (binääri)muodossa, rakenteellisena tiedostona, joka hyödyntää XML-rakenteita tai JSON-serialisointina. Myös tietokantaan tallennus on eräs serialisoinnin muoto.
